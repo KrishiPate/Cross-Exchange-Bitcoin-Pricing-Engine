@@ -1,0 +1,4 @@
+.vs/
+VENDORS/boost_1_90_0/
+bin/*.exe
+bin/*.pdb
