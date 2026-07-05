@@ -1,4 +1,5 @@
 .vs/
 VENDORS/boost_1_90_0/
+MDAdaptor/build/
 bin/*.exe
 bin/*.pdb
